@@ -1,6 +1,8 @@
 import { Suspense } from "react"
 import Bottles from "./Components/Bottles/Bottles"
 
+
+
 const fetchPromise = fetch("./bottle.json").then(res => res.json())
 function App() {
 

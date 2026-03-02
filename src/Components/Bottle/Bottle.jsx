@@ -6,22 +6,22 @@ const Bottle = ({bottle,handleAdd}) => {
 
         const [add,setAdd] = useState(false);
         
-        const handleVisited = ()=>
+        const handleVisited = (bot)=>
         {
            setAdd(!add)
-            handleAdd(bottle);
+            handleAdd(bot);
             
             
         }
     
     return (
-        <div className={`cart ${add? "cart-active" : ""}`}>
+        <div className={`cart ${add? "cart-active" : "cart"}`}>
             <img src={img} alt="There is no image added" />
             <h1>Name :{name} </h1>
             <p className="">Brand  : {seller}</p>
             <p className="">Price : {price}</p>
             <p className="">Remaing : {rating}</p>
-            <button onClick={handleVisited}>{
+            <button onClick={()=>handleVisited(bottle)}>{
                 add ? "Added" : "Add"}</button>
             
         </div>

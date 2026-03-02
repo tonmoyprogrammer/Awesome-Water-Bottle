@@ -1,0 +1,21 @@
+.cart1 img
+{
+    width: 100px;
+    height: 100px;
+    border-radius: 25px;
+
+}
+.cart button
+{
+    margin-top: 5px;
+    padding:10px 30px;
+    background-color: skyblue;
+    font-size: medium;
+    color:blueviolet;
+    border-radius: 27px;
+    text-align: center;
+}
+.cart1{
+    display: grid;
+    justify-items: center;
+}
