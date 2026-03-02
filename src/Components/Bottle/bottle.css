@@ -1,0 +1,36 @@
+.cart
+{
+   
+    color:goldenrod; 
+    background-color: white;
+    padding:10px 20px;
+    text-align: center;
+    border:1px solid darkmagenta;
+    border-radius: 25px;
+    box-shadow:1px 1px 1px blanchedalmond;
+}
+.cart img{
+    height: 300px;
+    width:70%;
+    border-radius: 27px;
+}
+.cart button
+{
+    padding:10px 30px;
+    background-color: skyblue;
+    font-size: medium;
+    color:blueviolet;
+    border-radius: 27px;
+    text-align: centers;
+}
+.cart-active
+{
+   
+    color:goldenrod; 
+    background-color: blueviolet;
+    padding:10px 20px;
+    text-align: center;
+    border:1px solid darkmagenta;
+    border-radius: 25px;
+    box-shadow:1px 1px 1px white;
+}
